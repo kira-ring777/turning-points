@@ -428,7 +428,10 @@ function run(){
   }
   h+='<div class="cta"><h3>この年に、何が起きるのでしょう</h3>'+
      '<p>ここに出ているのは「いつ星の節目が来るか」だけです。その年にどんなテーマが動くのか、過去の節目でどう答え合わせをするのかは、記事にまとめました。</p>'+
-     '<a href="#" id="artlink">▶ 記事を読む</a></div>';
+     '<a href="#" id="artlink">▶ 記事を読む</a>'+
+     /* ★2026-11-02 Hiromi「もっと知りたい方はセッションへ」＝結果を見た直後の人に1行だけ。⚠️段落を積まない（引き1行＋案内1行） */
+     '<p style="margin-top:18px">その年に、ご自分の星では何が動いているのか。おひとりずつ、お話ししながら見ていくセッションもあります。</p>'+
+     '<a href="https://mosh.jp/services/347477" target="_blank" rel="noopener noreferrer" onclick="try{window.__count&&window.__count(\'session\')}catch(e){}">▶ あなたの現在地を知る星読みセッション</a></div>';
   const out=document.getElementById('out');out.innerHTML=h;out.style.display='block';
   try{if(window.__count)window.__count('calc');}catch(e){}
   out.scrollIntoView({behavior:'smooth',block:'start'});
@@ -447,6 +450,8 @@ document.addEventListener('keydown',e=>{if(e.key==='Enter')run();});
       try{ fetch(BASE+key,{cache:'no-store',keepalive:true})['catch'](function(){}); }catch(e){}
     };
     window.__count('open');
+    /* ★2026-11-02 LINEのメニューから開いた数＝リンクに ?from=line を付けてある */
+    if(/[?&]from=line/.test(location.search)) window.__count('open-line');
   }catch(e){}
 })();
 </script>
