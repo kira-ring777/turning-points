@@ -428,7 +428,9 @@ function run(){
   }
   h+='<div class="cta"><h3>この年に、何が起きるのでしょう</h3>'+
      '<p>ここに出ているのは「いつ星の節目が来るか」だけです。その年にどんなテーマが動くのか、過去の節目でどう答え合わせをするのかは、記事にまとめました。</p>'+
-     '<a href="#" id="artlink">▶ 記事を読む</a>'+
+     '<p style="margin:0 0 6px">（こちらは有料の記事です）</p>'+
+     /* ★2026-11-28 Hiromi指摘＝リンク先が「#」のままだった → 9/23有料記事へ。有料と明記（無料の場から有料記事を案内するときの決まり） */
+     '<a href="https://note.com/mariru67/n/ne0d0eaec5549" id="artlink" target="_blank" rel="noopener noreferrer" onclick="try{window.__count&&window.__count(\'article\')}catch(e){}">▶ 記事を読む</a>'+
      /* ★2026-11-02 Hiromi「もっと知りたい方はセッションへ」＝結果を見た直後の人に1行だけ。⚠️段落を積まない（引き1行＋案内1行） */
      '<p style="margin-top:18px">その年に、ご自分の星では何が動いているのか。おひとりずつ、お話ししながら見ていくセッションもあります。</p>'+
      '<a href="https://mosh.jp/services/347477" target="_blank" rel="noopener noreferrer" onclick="try{window.__count&&window.__count(\'session\')}catch(e){}">▶ あなたの現在地を知る星読みセッション</a></div>';
